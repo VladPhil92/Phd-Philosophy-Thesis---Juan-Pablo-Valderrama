@@ -351,11 +351,11 @@ candidata no acredita que haya sido leída ni que su posición haya sido adoptad
 
 La selección del corpus permanece pendiente de justificación documental.
 [`research/sources/library-manifest.md`](research/sources/library-manifest.md) reúne una
-propuesta de 227 obras candidatas —corpus primario, bibliografía secundaria,
+inventario de 265 registros numerados de fuentes (más dos registros históricos separados) —corpus primario, bibliografía secundaria,
 estado del arte del giro político animal, contexto de soberanía y
 biopolítica, profundización posthumanista y multiespecie, metodología, una
 ampliación 2020–2026, gobernanza algorítmica y economía política del dato, y
-frontera humano/IA y control biopolítico (`PI-08`)— clasificadas por
+frontera humano/IA y control biopolítico (`PI-08`), y el bloque K sobre técnica, animalidad e IA— clasificados por
 prioridad y con su estado de verificación declarado. Es un punto de partida
 para la selección, no una
 lista de lectura cerrada: la gran mayoría de sus entradas permanece sin
@@ -371,7 +371,7 @@ cuando corresponda, con una ficha analítica. Las fuentes secundarias, los
 resúmenes y las salidas automatizadas no se presentan como lectura directa.
 
 [`research/reading-schedule.md`](research/reading-schedule.md) propone una
-secuencia temporal de lectura para 212 de esas obras, en el orden
+secuencia temporal de lectura para 212 obras del inventario anterior al bloque K, en el orden
 metodológico de `research/methodology.md` §1–2 — es una propuesta de ritmo
 y orden, no una decisión metodológica cerrada ni un registro de lectura
 realizada.
@@ -576,13 +576,13 @@ Sujeto a revisión si la investigación lo exige, no a decisiones pendientes
 por defecto.
 
 **Corpus:** [`research/sources/library-manifest.md`](research/sources/library-manifest.md)
-reúne 227 obras candidatas, incluida la sección `PI-08` añadida el
+reúne 265 registros numerados de fuentes, incluidos 40 candidatos nuevos del bloque K sobre técnica, animalidad e IA (2026-12-13), además de dos registros históricos separados. Incluye la sección `PI-08` añadida el
 2026-08-11 (`DEC-023`) y su alcance ampliado hacia la frontera humano/IA el
 2026-08-12 (`DEC-025`). Tres fuentes primarias tienen edición verificada,
 ficha de lectura y citas cotejadas por el investigador (`SRC-002`,
 `SRC-004`, `SRC-005` en `bibliography.bib` y `research/sources/notes/`).
 [`research/reading-schedule.md`](research/reading-schedule.md) propone,
-sin decidirlo, un orden y ritmo de lectura para 212 de las 227 obras del
+sin decidirlo, un orden y ritmo de lectura para 212 obras del inventario anterior a la ampliación K del
 manifiesto, incluidas las ocho candidatas de la sección J (`SRC-219`–`226`,
 `DEC-025`), leídas al final de la Fase 8 junto a la sección I.
 

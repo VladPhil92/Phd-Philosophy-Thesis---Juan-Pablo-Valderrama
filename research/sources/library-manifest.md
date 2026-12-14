@@ -60,6 +60,7 @@ incorporada.
   Harvard University Press a secas). Requieren la misma verificación de
   edición y lectura que cualquier otro candidato antes de avanzar en la
   escala de estados.
+- **SRC-227 a SRC-266**: ampliación bibliográfica del 2026-12-13, bloque K, con estados de identidad diferenciados y referencias externas cuando disponibles. Revisión humana pendiente.
 - Ninguna entrada de este documento se marca `EDITION_VERIFIED`,
   `ACQUIRED`, `READING`, `READ` ni `CITED`. Esos estados solo los asigna el
   investigador cuando adquiere y verifica la edición real que va a citar.
@@ -99,7 +100,7 @@ declaró el investigador mismo, no una sesión de IA de forma autónoma.
 | `PRIMARY_CORE` | Interviene directamente en la construcción de la tesis, lectura obligatoria | A (prioridad máxima) |
 | `PRIMARY_SUPPORTING` | Corpus primario de apoyo | A (resto) |
 | `SECONDARY_CORE` | Interpretación crítica del corpus primario | B |
-| `STATE_OF_ART` | Estado del arte del giro político animal / comunidad interespecie (C); estado del arte de la gobernanza algorítmica y economía política del dato, `PI-08` (I); estado del arte de la frontera humano/IA y control biopolítico, alcance ampliado de `PI-08` (J) | C, I, J, más una parte de G |
+| `STATE_OF_ART` | Estado del arte del giro político animal / comunidad interespecie (C); estado del arte de la gobernanza algorítmica y economía política del dato, `PI-08` (I); estado del arte de la frontera humano/IA y control biopolítico, alcance ampliado de `PI-08` (J) | C, I, J, K, más una parte de G |
 | `CONTEXT` | Soberanía, comunidad, frontera, ciudadanía, biopolítica | D, más una parte de G |
 | `DEEPENING` / `COMPLEMENTARY` | Posthumanismo, estudios multiespecie, antropología, etología (se trata como un solo nivel; no se distinguen ambas etiquetas mientras el corpus no lo requiera) | E, más una parte de G |
 | `METHODOLOGY` | Método filosófico, historia conceptual, trazabilidad computacional | F, más una parte de G |
@@ -476,6 +477,55 @@ entradas acredita lectura, edición confirmada ni adquisición — la
 verificación de identidad no sustituye la verificación de edición y
 lectura que exige `research/methodology.md` §2 (`DEC-014`) antes de
 promover cualquier candidato a `bibliography.bib`.
+
+## K. Animalidad, técnica, inteligencia artificial y límites de lo humano (SRC-227–SRC-266)
+
+> Ampliación exploratoria solicitada por el investigador el 2026-12-13. Diálogo con las genealogías existentes, especialmente PI-03, PI-04 y PI-08; no modifica preguntas, método ni hipótesis, ni presupone equivalencia ontológica entre animal y máquina. Las categorías son propuestas funcionales de selección, no decisiones definitivas. Las entradas IDENTITY_VERIFIED cuentan con referencia externa de identidad; las CANDIDATE requieren confirmación adicional. Ninguna acredita lectura, edición cotejada, adquisición ni incorporación a bibliography.bib. Véase el registro de IA IA-2026-12-13-01.
+
+| SRC | Autor(es) | Título | Año | Clasificación | PI relacionadas | Fuente de verificación o pista | Estado |
+|---|---|---|---|---|---|---|---|
+| SRC-227 | Hayles, N. K. | *Bacteria to AI: Human Futures with Our Nonhuman Symbionts* | 2025 | DEEPENING | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.7208/chicago/9780226837468) | IDENTITY_VERIFIED |
+| SRC-228 | Hui, Y. | *Machine and Sovereignty: For a Planetary Thinking* | 2024 | PRIMARY_SUPPORTING | PI-01, PI-02, PI-07, PI-08 | [Referencia](https://www.upress.umn.edu/9781517917418/machine-and-sovereignty/) | IDENTITY_VERIFIED |
+| SRC-229 | Birch, J. | *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI* | 2024 | DEEPENING | PI-04, PI-06, PI-08 | [Referencia](https://doi.org/10.1093/9780191966729.001.0001) | IDENTITY_VERIFIED |
+| SRC-230 | Gunkel, D. J. | *Person, Thing, Robot: A Moral and Legal Ontology for the 21st Century and Beyond* | 2023 | PRIMARY_SUPPORTING | PI-03, PI-06, PI-08 | [Referencia](https://mitpress.mit.edu/9780262546157/person-thing-robot/) | IDENTITY_VERIFIED |
+| SRC-231 | Sauchelli, A. | *Phase Animalism and Artificial Intelligence* | 2026 | STATE_OF_ART | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.1007/s11229-026-05496-y) | IDENTITY_VERIFIED |
+| SRC-232 | Rubín Álvarez, A. | *Huella difractiva y fantología cuántica: fundamentos filosóficos para una crítica posthumana de la IA desde Derrida y Barad* | 2025 | SECONDARY_CORE | PI-03, PI-04, PI-08 | [Referencia](https://revistas.ucm.es/index.php/ASEM/de/article/view/102028) | IDENTITY_VERIFIED |
+| SRC-233 | Boudourides, M. | *Neither Instruments nor Mirrors: Animal Alterity and the Ethics of Algorithmic Mediation* | 2026 (online) | STATE_OF_ART | PI-04, PI-06, PI-07, PI-08 | [Referencia](https://link.springer.com/article/10.1007/s43681-026-01523-3) | IDENTITY_VERIFIED |
+| SRC-234 | Sun, Y. | *Ethics Out of the Law: Animal and Secret in Late Derrida* | 2026 (por confirmar) | SECONDARY_CORE | PI-04, PI-07 | [Referencia](https://doi.org/10.1080/17409292.2026.2640800) | CANDIDATE |
+| SRC-235 | de Jong, E. & Bossert, L. | *Animal and Technology Ethics: The Need to Bring Them into Conversation* | 2026 | STATE_OF_ART | PI-04, PI-06, PI-08 | [Referencia](https://doi.org/10.1080/21550085.2026.2640852) | IDENTITY_VERIFIED |
+| SRC-236 | Alcantara & Andrews (nombres por confirmar) | *Can We Talk to the Animals? The Ethics of Using Machine Learning to Decode Animal Communication* | 2026 (por confirmar) | STATE_OF_ART | PI-04, PI-06, PI-08 | [Referencia](https://doi.org/10.1007/s11245-026-10409-2) | CANDIDATE |
+| SRC-237 | Wilks, Ladak & Loughnan | *Why AI Might Not Gain Moral Standing: Lessons from Animal Ethics* | 2026 (volumen) | STATE_OF_ART | PI-04, PI-06, PI-08 | [Referencia](https://www.research.ed.ac.uk/en/publications/why-ai-might-not-gain-moral-standing-lessons-from-animal-ethics/) | IDENTITY_VERIFIED |
+| SRC-238 | Coghlan, Parker & Lederman (autoría completa por cotejar) | *AI Ethics Guidelines: Time to Include Animals* | 2026 | STATE_OF_ART | PI-06, PI-08 | [Referencia](https://pubmed.ncbi.nlm.nih.gov/41504948/) | IDENTITY_VERIFIED |
+| SRC-239 | Wellner, G. et al. | *Animal Technics: A Tribute to Don Ihde* | 2025 | STATE_OF_ART | PI-03, PI-04, PI-08 | [Referencia](https://philpapers.org/browse/animal-culture) | IDENTITY_VERIFIED |
+| SRC-240 | Sun, Y. | *What Is Mechanic Deconstruction? Late Derrida’s Reflections on the “Machine”* | 2025 | SECONDARY_CORE | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.1080/09672559.2025.2604799) | IDENTITY_VERIFIED |
+| SRC-241 | Prunotto, P. | *Metamorphosis of Deconstruction: Life, Death, and Technics in Jacques Derrida and Bernard Stiegler* | 2025 | SECONDARY_CORE | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.17990/RPF/2025_81_1_0557) | IDENTITY_VERIFIED |
+| SRC-242 | Tse, Y. F., Moret, A., Ziesche, S. & Singer, P. | *AI Alignment: The Case for Including Animals* | 2025 | STATE_OF_ART | PI-06, PI-08 | [Referencia](https://doi.org/10.1007/s13347-025-00979-1) | IDENTITY_VERIFIED |
+| SRC-243 | de Jong, E. | *From Blind Spot to Stakeholder: Animals in Technology Ethics and Responsible Innovation* | 2026 | STATE_OF_ART | PI-06, PI-08 | [Referencia](https://doi.org/10.1007/s11948-026-00617-9) | IDENTITY_VERIFIED |
+| SRC-244 | Stiegler, B. | *Technics and Time, 1: The Fault of Epimetheus* | 1994/1998 | PRIMARY_SUPPORTING | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.1515/9781503616738-fm) | IDENTITY_VERIFIED |
+| SRC-245 | Stiegler, B. | *Automatic Society, Volume 1: The Future of Work* | 2016 | PRIMARY_SUPPORTING | PI-07, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-246 | Hui, Y. | *The Question Concerning Technology in China: An Essay in Cosmotechnics* | 2016 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://www.urbanomic.com/book/question-concerning-technology-china/) | IDENTITY_VERIFIED |
+| SRC-247 | Hui, Y. | *On the Existence of Digital Objects* | 2016 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://mitpress.mit.edu/author/yuk-hui-15776/) | IDENTITY_VERIFIED |
+| SRC-248 | Gunkel, D. J. | *The Machine Question: Critical Perspectives on AI, Robots, and Ethics* | 2012 | PRIMARY_SUPPORTING | PI-03, PI-04, PI-06, PI-08 | [Referencia](https://mitpress.mit.edu/9780262017435/the-machine-question/) | IDENTITY_VERIFIED |
+| SRC-249 | Gunkel, D. J. | *Robot Rights* | 2018 | PRIMARY_SUPPORTING | PI-06, PI-08 | [Referencia](https://mitpress.mit.edu/author/david-j-gunkel-6657/) | IDENTITY_VERIFIED |
+| SRC-250 | Malabou, C. | *Morphing Intelligence: From IQ Measurement to Artificial Brains* | 2019 | PRIMARY_SUPPORTING | PI-03, PI-04, PI-08 | [Referencia](https://cup.columbia.edu/book/morphing-intelligence/9780231547239/) | IDENTITY_VERIFIED |
+| SRC-251 | Malabou, C. | *Plasticity at the Dusk of Writing: Dialectic, Destruction, Deconstruction* | 2010 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://gblab-eup.glassboxx.com/authors/catherine-malabou?oa=1&when=forthcoming) | IDENTITY_VERIFIED |
+| SRC-252 | Malabou, C. | *The Heidegger Change: On the Fantastic in Philosophy* | 2011 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://gblab-eup.glassboxx.com/authors/catherine-malabou?oa=1&when=forthcoming) | IDENTITY_VERIFIED |
+| SRC-253 | Dreyfus, H. L. | *What Computers Still Can't Do: A Critique of Artificial Reason* | 1992 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://mitpress.mit.edu/9780262041348/what-computers-still-cant-do/) | IDENTITY_VERIFIED |
+| SRC-254 | Ihde, D. | *Technology and the Lifeworld: From Garden to Earth* | 1990 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://philpapers.org/rec/PENRAO-2) | IDENTITY_VERIFIED |
+| SRC-255 | Ihde, D. | *Heidegger's Technologies: Postphenomenological Perspectives* | 2010 (primera edición por cotejar) | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://philpapers.org/rec/IHDHTP-3) | CANDIDATE |
+| SRC-256 | Heidegger, M. | *The Question Concerning Technology and Other Essays* | 1977 | PRIMARY_CORE | PI-03, PI-08 | [Referencia](https://ndlsearch.ndl.go.jp/en/books/R100000136-I1971993809786728238) | IDENTITY_VERIFIED |
+| SRC-257 | Derrida, J. | *Papier machine* | 2001 | PRIMARY_CORE | PI-03, PI-04, PI-08 | [Referencia](https://doi.org/10.1080/09672559.2025.2604799) | CANDIDATE |
+| SRC-258 | Derrida, J. & Stiegler, B. | *Échographies de la télévision* | 1996 | PRIMARY_SUPPORTING | PI-03, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-259 | Simondon, G. | *Du mode d'existence des objets techniques* | 1958 | PRIMARY_SUPPORTING | PI-03, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-260 | Sloterdijk, P. | *Reglas para el parque humano* | 1999 (original) | DEEPENING | PI-03, PI-04, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-261 | Haraway, D. J. | *A Cyborg Manifesto* | 1985 | DEEPENING | PI-03, PI-04, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-262 | Coeckelbergh, M. | *Growing Moral Relations* | 2012 | PRIMARY_SUPPORTING | PI-06, PI-08 | [Referencia](https://coeckelbergh.net/books-2/) | CANDIDATE |
+| SRC-263 | Coeckelbergh, M. | *The Political Philosophy of AI* | 2022 | PRIMARY_SUPPORTING | PI-01, PI-07, PI-08 | [Referencia](https://coeckelbergh.net/books-2/) | CANDIDATE |
+| SRC-264 | Ferrando, F. | *Philosophical Posthumanism* | 2019 | DEEPENING | PI-03, PI-04, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-265 | Dreyfus, H. L. | *Being-in-the-World* | 1991 | PRIMARY_SUPPORTING | PI-03, PI-08 | Pendiente de localización | CANDIDATE |
+| SRC-266 | Ihde, D. | *Postphenomenology and Technoscience: The Peking University Lectures* | 2009 | PRIMARY_SUPPORTING | PI-03, PI-08 | [Referencia](https://philpapers.org/rec/IHDET-2) | CANDIDATE |
+
+**Prioridad de lectura propuesta:** Stiegler (tecnicidad originaria), Hui (cosmotécnica y soberanía), Gunkel (alteridad artificial), Malabou (plasticidad e inteligencia), Dreyfus (comprensión situada) e Ihde (mediación técnica). Contrastar con Hayles, Birch, Sauchelli y los artículos de Sun, Prunotto y Rubín Álvarez. Las obras ya registradas SRC-216 y SRC-225 se mantienen sin duplicación; también SRC-120, SRC-121 y SRC-181 son antecedentes de este bloque. Verificar expresamente los límites del traslado conceptual entre seres vivos y sistemas artificiales; distinguir agencia operativa, sensibilidad, personalidad jurídica, responsabilidad y soberanía. No se fija un nuevo eje metodológico sin decisión humana.
 
 ## Duplicados y observaciones de calidad ya detectados
 
